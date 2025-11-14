@@ -1,5 +1,5 @@
 [project]
-name = "biomcp-python"
+name = "iflow-mcp_biomcp-python"
 version = "0.4.6"
 description = "Biomedical Model Context Protocol Server"
 authors = [{ name = "Ian Maurer", email = "imaurer@gmail.com" }]
